@@ -1,0 +1,11 @@
+PRE-PUBLISH CHECKLIST
+[ ] Add real LinkedIn profile URL in src/data/portfolio.js
+[ ] Add professional email in src/data/portfolio.js
+[ ] Confirm project descriptions and public repository visibility
+[ ] Add public/resume.pdf if you want a resume download
+[ ] Create GitHub repo: sagar-cloud-devops-portfolio
+[ ] Push main branch
+[ ] Enable GitHub Pages using GitHub Actions
+[ ] Confirm deployment workflow succeeds
+[ ] Open and test the live URL
+[ ] Replace LinkedIn announcement placeholder with verified live URL
